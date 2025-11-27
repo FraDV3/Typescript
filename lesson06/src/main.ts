@@ -119,4 +119,4 @@ myBands.data = [...myBands.data, 'ZZ Top'];
 console.log(myBands.data)
 
 
-myBands.data = ['PFM', 5150]
+// myBands.data = ['PFM', 5150]; // Error
